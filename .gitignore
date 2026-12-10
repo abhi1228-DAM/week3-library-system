@@ -1,0 +1,10 @@
+.DS_Store
+.AppleDouble
+.LSOverride
+out/
+build/
+target/
+*.class
+*.log
+exports/*.csv
+data/*.tmp

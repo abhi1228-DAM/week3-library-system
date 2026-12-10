@@ -1,0 +1,87 @@
+==========================================================================
+                 CONSOLE LIBRARY MANAGEMENT SYSTEM
+==========================================================================
+Loaded 3 books and 5 members.
+
+--------------------------------------------------------------------------
+ LIBRARY MENU
+--------------------------------------------------------------------------
+ 1. Add New Book
+ 2. View All Books
+ 3. Search Books
+ 4. Remove Book
+ 5. Register Member
+ 6. View All Members
+ 7. Borrow Book
+ 8. Return Book
+ 9. Reserve Book
+10. View Library Statistics
+11. Export Data to CSV
+12. Search Members
+13. Cancel Reservation
+14. Save and Exit
+--------------------------------------------------------------------------
+Enter your choice: 
+ALL BOOKS
+--------------------------------------------------------------------------------------------------------------
+ISBN             TITLE                            AUTHOR                   YEAR   STATUS                      
+--------------------------------------------------------------------------------------------------------------
+9780134685991    Effective Java                   Joshua Bloch             2018   Available                   
+9781617294945    Spring in Action                 Craig Walls              2020   Borrowed: MEM001            
+  Due date: 2026-12-24
+9781492052205    Fluent Python                    Luciano Ramalho          2021   Available                   
+--------------------------------------------------------------------------------------------------------------
+Total books: 3
+
+
+--------------------------------------------------------------------------
+ LIBRARY MENU
+--------------------------------------------------------------------------
+ 1. Add New Book
+ 2. View All Books
+ 3. Search Books
+ 4. Remove Book
+ 5. Register Member
+ 6. View All Members
+ 7. Borrow Book
+ 8. Return Book
+ 9. Reserve Book
+10. View Library Statistics
+11. Export Data to CSV
+12. Search Members
+13. Cancel Reservation
+14. Save and Exit
+--------------------------------------------------------------------------
+Enter your choice: 
+LIBRARY STATISTICS
+------------------------------------------
+Total books:                        3
+Available copies:                   2
+Borrowed copies:                    1
+Registered members:                 5
+Overdue books:                      0
+Active reservations:                0
+------------------------------------------
+
+
+--------------------------------------------------------------------------
+ LIBRARY MENU
+--------------------------------------------------------------------------
+ 1. Add New Book
+ 2. View All Books
+ 3. Search Books
+ 4. Remove Book
+ 5. Register Member
+ 6. View All Members
+ 7. Borrow Book
+ 8. Return Book
+ 9. Reserve Book
+10. View Library Statistics
+11. Export Data to CSV
+12. Search Members
+13. Cancel Reservation
+14. Save and Exit
+--------------------------------------------------------------------------
+Enter your choice: 
+All data saved. Thank you for using the library system.
+
